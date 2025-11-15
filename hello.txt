@@ -1,0 +1,1 @@
+Arkadii Akopian\n101513972 ID\nGit repository created from AWS EC2 instance
